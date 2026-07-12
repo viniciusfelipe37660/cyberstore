@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/header/style.css">
+    <link rel="stylesheet" href="/register/register.css">
+    <title>Criar Conta | Cyberstore</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="register-container">
+        <form id="register-form" class="register-box">
+            <h1>Criar Conta</h1>
+
+            <div class="input-group">
+                <label for="name">Nome</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="password" placeholder="Crie uma senha" required minlength="6">
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">Confirme a Senha</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Digite a senha novamente" required minlength="6">
+            </div>
+
+            <span id="error-msg" class="error-msg"></span>
+            <span id="success-msg" class="success-msg"></span>
+
+            <button type="submit" class="btn-register">Criar Conta</button>
+
+            <p class="login-link">
+                Já tem uma conta? <a href="/login">Entrar</a>
+            </p>
+        </form>
+    </main>
+
+    <script src="/header/header.js"></script>
+    <script src="/register/register.js"></script>
+</body>
+</html>

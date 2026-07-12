@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cupons - Painel Administrativo</title>
+
+    <link rel="stylesheet" href="/admin/admin.css">
+    <link rel="stylesheet" href="/admin/coupons.css">
+</head>
+<body>
+
+    <!-- Barra Lateral -->
+    <div class="sidebar">
+        <h2>Painel Admin</h2>
+        <a href="/admin/">Dashboard</a>
+        <a href="/admin/products.html">Produtos</a>
+        <a href="/admin/orders.html">Pedidos</a>
+        <a href="/admin/categories.html">Categorias</a>
+        <a href="/admin/users.html">Usuários</a>
+        <a href="#" class="active">Cupons</a>
+        <a href="/home">Sair para Loja</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Cupons</h1>
+            <p>Crie e gerencie cupons de desconto da loja.</p>
+        </div>
+
+        <div class="coupons-layout">
+            <div class="form-section">
+                <h3>Novo Cupom</h3>
+                <form id="coupon-form">
+                    <div class="form-group">
+                        <label for="code">Código</label>
+                        <input type="text" id="code" required minlength="3" placeholder="Ex: BEMVINDO10">
+                    </div>
+                    <div class="form-group">
+                        <label for="discount_percent">Desconto (%)</label>
+                        <input type="number" id="discount_percent" required min="1" max="100" step="0.01" placeholder="Ex: 10">
+                    </div>
+                    <div class="form-group">
+                        <label for="expires_at">Validade (opcional)</label>
+                        <input type="date" id="expires_at">
+                    </div>
+                    <div class="form-group">
+                        <label for="usage_limit">Limite de usos (opcional)</label>
+                        <input type="number" id="usage_limit" min="1" placeholder="Ex: 100 (deixe vazio p/ ilimitado)">
+                    </div>
+                    <button type="submit" class="btn-submit">Criar Cupom</button>
+                </form>
+            </div>
+
+            <div class="coupons-table-wrapper">
+                <table class="coupons-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Código</th>
+                            <th>Desconto</th>
+                            <th>Validade</th>
+                            <th>Usos</th>
+                            <th>Ativo</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="coupons-tbody">
+                        <!-- preenchido via JS -->
+                    </tbody>
+                </table>
+                <div id="empty-state" class="empty-state" style="display:none;">
+                    Nenhum cupom cadastrado ainda.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/admin/coupons.js"></script>
+
+</body>
+</html>

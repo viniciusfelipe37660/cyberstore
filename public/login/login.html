@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CyberStore</title>
+    <link rel="stylesheet" href="/login/login.css">
+</head>
+<body>
+
+    <main class="login-container">
+        <form id="login-form" class="login-box">
+            <h1>Entrar</h1>
+
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <!-- LINK ADICIONADO AQUI 👇 -->
+            <div class="forgot-container">
+                <a href="#" id="open-forgot-modal">Esqueceu a senha?</a>
+            </div>
+
+            <span id="error-msg" class="error-msg"></span>
+
+            <button type="submit" class="btn-login">Entrar</button>
+
+            <p class="cadastro-link">
+                Não tem uma conta? <a href="cadastro.html">Cadastre-se</a>
+            </p>
+        </form>
+    </main>
+
+    <!-- ESTRUTURA DO MODAL ADICIONADA AQUI 👇 -->
+    <div id="forgot-modal" class="modal" >
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Recuperar Senha</h2>
+            <p>Digite seu e-mail cadastrado para receber as instruções de recuperação.</p>
+            
+            <form id="forgot-form">
+                <div class="input-group">
+                    <label for="forgot-email">E-mail</label>
+                    <input type="email" id="forgot-email" required placeholder="seuemail@exemplo.com">
+                </div>
+                <button type="submit" id="forgot-submit-btn" class="btn-login">Enviar Instruções</button>
+            </form>
+            <p id="forgot-message" "></p>
+        </div>
+    </div>
+
+    <!-- Seu arquivo JavaScript que controla a página -->
+    <script src="../login/cadastro.js"></script>
+</body>
+</html>

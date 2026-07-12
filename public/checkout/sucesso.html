@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compra Realizada com Sucesso! - CyberStore</title>
+   
+    <link rel="stylesheet" href="/checkout/sucesso.css">
+</head>
+<body>
+
+    <main class="status-container">
+        <!-- 1. Estado de Carregamento Inicial -->
+        <div id="loading-state" class="status-box">
+            <h1 class="pulse">Verificando Pagamento...</h1>
+            <p>Por favor, aguarde enquanto confirmamos os dados com o Stripe.</p>
+        </div>
+
+        <!-- 2. Caixa de Sucesso Real (Inicia oculta) -->
+        <div id="success-box" class="status-box" style="display: none;">
+            <div class="status-icon icon-success">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+            </div>
+
+            <h1>Pagamento Confirmado!</h1>
+            <p>Obrigado pela sua compra. Seu pedido foi processado com sucesso em nosso sistema.</p>
+            
+            <!-- Quadro com os dados dinâmicos injetados via JS -->
+            <div class="info-badge">
+                <p><strong>Código da Sessão:</strong> <span id="info-session" class="code-text"></span></p>
+                <p><strong>Status no Banco:</strong> <span class="status-paid">Pago (Paid)</span></p>
+            </div>
+
+            <div class="actions-group">
+                <a href="/home" class="btn-primary">Voltar para a Loja</a>
+            </div>
+        </div>
+
+        <!-- 3. Caixa de Erro caso a sessão seja inválida -->
+        <div id="error-box" class="status-box" style="display: none;">
+            <div class="status-icon icon-error">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+            </div>
+            <h1>Falha na Validação</h1>
+            <p>Não encontramos um pagamento válido para esta sessão ou o processamento ainda está pendente.</p>
+            <div class="actions-group">
+                <a href="/home" class="btn-secondary">Ir para a Home</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Executa o script que faz a checagem no banco de dados -->
+    <script src="/checkout/sucesso.js"></script>
+</body>
+</html>

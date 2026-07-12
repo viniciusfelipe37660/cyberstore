@@ -1,0 +1,113 @@
+/* Estilos específicos da tabela de produtos. */
+.products-table-wrapper {
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 24px;
+    overflow-x: auto;
+}
+table.products-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e5e5e5;
+}
+table.products-table th,
+table.products-table td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 14px;
+}
+table.products-table th {
+    color: #9ca3af;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+table.products-table tr:hover {
+    background: #222222;
+}
+.action-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: 6px;
+}
+.btn-edit {
+    background: #6366f1;
+    color: #fff;
+}
+.btn-delete {
+    background: #ef4444;
+    color: #fff;
+}
+.empty-state {
+    color: #9ca3af;
+    padding: 24px;
+    text-align: center;
+}
+
+/* Modal de edição */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+.modal-overlay.open {
+    display: flex;
+}
+.modal-box {
+    background: #1a1a1a;
+    padding: 24px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 420px;
+}
+.modal-box h3 {
+    color: #fff;
+    margin-bottom: 16px;
+}
+.modal-box label {
+    display: block;
+    color: #9ca3af;
+    font-size: 13px;
+    margin: 12px 0 4px;
+}
+.modal-box input,
+.modal-box select,
+.modal-box textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #111;
+    color: #fff;
+    box-sizing: border-box;
+}
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.btn-cancel {
+    background: #333;
+    color: #fff;
+}
+.btn-save {
+    background: #6366f1;
+    color: #fff;
+}
+.modal-actions button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}

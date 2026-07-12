@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos - Painel Administrativo</title>
+
+    <link rel="stylesheet" href="/admin/admin.css">
+    <link rel="stylesheet" href="/admin/orders.css">
+</head>
+<body>
+
+    <!-- Barra Lateral -->
+    <div class="sidebar">
+        <h2>Painel Admin</h2>
+        <a href="/admin/">Dashboard</a>
+        <a href="/admin/products.html">Produtos</a>
+        <a href="#" class="active">Pedidos</a>
+        <a href="/admin/categories.html">Categorias</a>
+        <a href="/admin/users.html">Usuários</a>
+        <a href="/admin/coupons.html">Cupons</a>
+        <a href="/home">Sair para Loja</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Pedidos</h1>
+            <p>Acompanhe e atualize o status dos pedidos da loja.</p>
+        </div>
+
+        <div class="orders-table-wrapper">
+            <table class="orders-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Cliente</th>
+                        <th>Produto</th>
+                        <th>Qtd</th>
+                        <th>Valor Pago</th>
+                        <th>Status</th>
+                        <th>Data</th>
+                    </tr>
+                </thead>
+                <tbody id="orders-tbody">
+                    <!-- preenchido via JS -->
+                </tbody>
+            </table>
+            <div id="empty-state" class="empty-state" style="display:none;">
+                Nenhum pedido encontrado ainda.
+            </div>
+        </div>
+    </div>
+
+    <script src="/admin/orders.js"></script>
+
+</body>
+</html>

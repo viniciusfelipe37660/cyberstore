@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0d0d0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.login-box {
+    background: #1a1a1a;
+    padding: 2.5rem;
+    border-radius: 10px;
+    width: 320px;
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.6rem;
+}
+
+.input-group {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.input-group input {
+    padding: 0.7rem;
+    border-radius: 5px;
+    border: 1px solid #333;
+    background: #262626;
+    color: #fff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.input-group input:focus {
+    border: 1px solid #00b894;
+}
+
+.input-group input::placeholder {
+    color: #777;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    background: #00b894;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-login:hover {
+    background: #019875;
+}
+
+.error-msg {
+    color: #ff4d4d;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 0.5rem;
+    min-height: 1rem;
+}
+
+.cadastro-link {
+    text-align: center;
+    margin-top: 1.2rem;
+    font-size: 0.85rem;
+    color: #ccc;
+}
+
+.cadastro-link a {
+    color: #00b894;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cadastro-link a:hover {
+    text-decoration: underline;
+}
+/* --- Estilos do Link Esqueci a Senha --- */
+.forgot-container {
+    text-align: right;
+    margin-top: -5px;
+    margin-bottom: 20px;
+}
+.forgot-container a {
+    color: #6c5ce7;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.forgot-container a:hover {
+    color: #a29bfe;
+    text-decoration: underline;
+}
+
+/* --- Estrutura da Janela Modal (Fundo Escuro) --- */
+.modal {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(4px); /* Efeito opcional de desfoque ao fundo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Caixa de Conteúdo do Modal --- */
+.modal-content {
+    background-color: #1e1e24; /* Cor escura combinando com o painel admin */
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 420px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+.modal-content h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+}
+.modal-content p {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+.modal-content .input-group {
+    margin-bottom: 20px;
+}
+
+/* --- Botão de Fechar (X) --- */
+.close-button {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #888;
+    transition: color 0.2s;
+}
+.close-button:hover {
+    color: #fff;
+}

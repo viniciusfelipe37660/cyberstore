@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/header/style.css">
+    <link rel="stylesheet" href="/cart/cart.css">
+    <title>Carrinho | Cyberstore</title>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <main class="cart-page">
+        <h1>Meu Carrinho</h1>
+
+        <div id="cart-items-container">
+            <!-- itens do carrinho inseridos via JS -->
+        </div>
+
+        <div class="cart-summary">
+            <div class="coupon-box">
+                <input type="text" id="coupon-input" placeholder="Código do cupom">
+                <button id="apply-coupon-btn" class="btn-secondary">Aplicar</button>
+            </div>
+            <p id="coupon-msg" class="coupon-msg"></p>
+
+            <p class="cart-subtotal">Subtotal: <span id="cart-subtotal">R$ 0,00</span></p>
+            <p class="cart-discount" id="cart-discount-row" style="display:none;">Desconto: <span id="cart-discount">R$ 0,00</span></p>
+            <p class="cart-total">Total: <span id="cart-total">R$ 0,00</span></p>
+            <button id="checkout-btn" class="btn-checkout">Finalizar Compra</button>
+        </div>
+    </main>
+
+    <script src="/header/header.js"></script>
+    <script src="/cart/cart.js"></script>
+</body>
+</html>

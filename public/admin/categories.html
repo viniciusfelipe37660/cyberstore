@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorias - Painel Administrativo</title>
+
+    <link rel="stylesheet" href="/admin/admin.css">
+    <link rel="stylesheet" href="/admin/categories.css">
+</head>
+<body>
+
+    <!-- Barra Lateral -->
+    <div class="sidebar">
+        <h2>Painel Admin</h2>
+        <a href="/admin/">Dashboard</a>
+        <a href="/admin/products.html">Produtos</a>
+        <a href="/admin/orders.html">Pedidos</a>
+        <a href="#" class="active">Categorias</a>
+        <a href="/home">Sair para Loja</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Categorias</h1>
+            <p>Crie, edite ou remova categorias de produtos.</p>
+        </div>
+
+        <div class="categories-layout">
+            <div class="form-section">
+                <h3>Nova Categoria</h3>
+                <form id="category-form">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" required minlength="2" placeholder="Ex: Scripts">
+                    </div>
+                    <button type="submit" class="btn-submit">Adicionar Categoria</button>
+                </form>
+            </div>
+
+            <div class="categories-table-wrapper">
+                <table class="categories-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="categories-tbody">
+                        <!-- preenchido via JS -->
+                    </tbody>
+                </table>
+                <div id="empty-state" class="empty-state" style="display:none;">
+                    Nenhuma categoria cadastrada ainda.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/admin/categories.js"></script>
+
+</body>
+</html>

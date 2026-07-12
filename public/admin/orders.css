@@ -1,0 +1,58 @@
+.orders-table-wrapper {
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 24px;
+    overflow-x: auto;
+}
+table.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e5e5e5;
+}
+table.orders-table th,
+table.orders-table td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 14px;
+    white-space: nowrap;
+}
+table.orders-table th {
+    color: #9ca3af;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+table.orders-table tr:hover {
+    background: #222222;
+}
+.status-select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #111;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.status-pending { background: #78350f; color: #fbbf24; }
+.status-paid { background: #064e3b; color: #34d399; }
+.status-cancelled { background: #450a0a; color: #f87171; }
+.status-refunded { background: #1e293b; color: #94a3b8; }
+.empty-state {
+    color: #9ca3af;
+    padding: 24px;
+    text-align: center;
+}
+.saving-hint {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-left: 8px;
+}

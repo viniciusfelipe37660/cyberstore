@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Painel Administrativo</title>
+
+    <link rel="stylesheet" href="/admin/admin.css">
+    <link rel="stylesheet" href="/admin/products.css">
+</head>
+<body>
+
+    <!-- Barra Lateral -->
+    <div class="sidebar">
+        <h2>Painel Admin</h2>
+        <a href="/admin/">Dashboard</a>
+        <a href="/admin/products.html" class="active">Produtos</a>
+        <a href="/admin/orders.html">Pedidos</a>
+        <a href="/admin/categories.html">Categorias</a>
+        <a href="/admin/users.html">Usuários</a>
+        <a href="/admin/coupons.html">Cupons</a>
+        <a href="/home">Sair para Loja</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Produtos</h1>
+            <p>Visualize, edite ou remova produtos cadastrados na loja.</p>
+        </div>
+
+        <div class="products-table-wrapper">
+            <table class="products-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Preço</th>
+                        <th>Estoque</th>
+                        <th>Categoria</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="products-tbody">
+                    <!-- preenchido via JS -->
+                </tbody>
+            </table>
+            <div id="empty-state" class="empty-state" style="display:none;">
+                Nenhum produto cadastrado ainda.
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de edição -->
+    <div class="modal-overlay" id="edit-modal">
+        <div class="modal-box">
+            <h3>Editar Produto</h3>
+            <form id="edit-form">
+                <input type="hidden" id="edit-id">
+
+                <label for="edit-title">Nome do Produto</label>
+                <input type="text" id="edit-title" required>
+
+                <label for="edit-description">Descrição</label>
+                <textarea id="edit-description" required minlength="10"></textarea>
+
+                <label for="edit-price">Preço (R$)</label>
+                <input type="number" id="edit-price" step="0.01" required>
+
+                <label for="edit-category">Categoria</label>
+                <select id="edit-category" required>
+                    <!-- preenchido via JS -->
+                </select>
+
+                <label for="edit-stock">Estoque</label>
+                <input type="number" id="edit-stock" required>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn-cancel" id="cancel-edit">Cancelar</button>
+                    <button type="submit" class="btn-save">Salvar Alterações</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/admin/products.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+.users-table-wrapper {
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 24px;
+    overflow-x: auto;
+}
+table.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e5e5e5;
+}
+table.users-table th,
+table.users-table td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 14px;
+    white-space: nowrap;
+}
+table.users-table th {
+    color: #9ca3af;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+table.users-table tr:hover {
+    background: #222222;
+}
+.role-select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #111;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+.confirmed-yes { color: #34d399; font-weight: 600; }
+.confirmed-no { color: #f87171; font-weight: 600; }
+.action-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+.btn-delete { background: #ef4444; color: #fff; }
+.saving-hint {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-left: 8px;
+}
+.empty-state {
+    color: #9ca3af;
+    padding: 24px;
+    text-align: center;
+}

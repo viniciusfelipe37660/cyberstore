@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo</title>
+  
+    <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+    <!-- Barra Lateral -->
+    <div class="sidebar">
+        <h2>Painel Admin</h2>
+        <a href="#" class="active">Dashboard</a>
+        <a href="/admin/products.html">Produtos</a>
+        <a href="/admin/orders.html">Pedidos</a>
+        <a href="/admin/categories.html">Categorias</a>
+        <a href="/admin/users.html">Usuários</a>
+        <a href="/admin/coupons.html">Cupons</a>
+        <a href="/home">Sair para Loja</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Bem-vindo de volta, Admin</h1>
+            <p>Gerencie seus produtos, estoque e acompanhe relatórios de vendas.</p>
+        </div>
+
+        <!-- Estatísticas Rápidas -->
+        <div class="stats-grid">
+            <div class="card">
+                <div class="card-title">Receita Total (Stripe)</div>
+                <div class="card-value" id="total-revenue">R$ 0,00</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Vendas Confirmadas</div>
+                <div class="card-value" id="total-sales">0</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Produtos Cadastrados</div>
+                <div class="card-value" id="total-products">0</div>
+            </div>
+        </div>
+
+        <!-- Formulário para Inserir Novo Produto -->
+        <div class="form-section">
+            <h3>Cadastrar Novo Produto</h3>
+            <form id="product-form">
+                <div class="form-group">
+                    <label for="title">Nome do Produto</label>
+                    <input type="text" id="title" required placeholder="Ex: Camiseta Preta Minimalista">
+                </div>
+                <div class="form-group">
+                    <label for="description">Descrição</label>
+                    <textarea id="description" required minlength="10" placeholder="Descreva o produto (mínimo 10 caracteres)"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="price">Preço (R$)</label>
+                    <input type="number" id="price" step="0.01" required placeholder="Ex: 89.90">
+                </div>
+                <div class="form-group">
+                    <label for="category">Categoria</label>
+                    <select id="category" required>
+                        <option value="" disabled selected>Selecione uma categoria</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="stock">Quantidade em Estoque</label>
+                    <input type="number" id="stock" required placeholder="Ex: 50">
+                </div>
+                <button type="submit" class="btn-submit">Salvar Produto</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Vinculando o arquivo JavaScript separado -->
+    <script src="/admin/admin.js"></script>
+
+</body>
+</html>

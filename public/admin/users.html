@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuários - Painel Administrativo</title>
+
+    <link rel="stylesheet" href="/admin/admin.css">
+    <link rel="stylesheet" href="/admin/users.css">
+</head>
+<body>
+
+    <!-- Barra Lateral -->
+    <div class="sidebar">
+        <h2>Painel Admin</h2>
+        <a href="/admin/">Dashboard</a>
+        <a href="/admin/products.html">Produtos</a>
+        <a href="/admin/orders.html">Pedidos</a>
+        <a href="/admin/categories.html">Categorias</a>
+        <a href="#" class="active">Usuários</a>
+        <a href="/admin/coupons.html">Cupons</a>
+        <a href="/home">Sair para Loja</a>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="main-content">
+        <div class="header">
+            <h1>Usuários</h1>
+            <p>Gerencie permissões e contas cadastradas na loja.</p>
+        </div>
+
+        <div class="users-table-wrapper">
+            <table class="users-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>E-mail confirmado</th>
+                        <th>Cadastrado em</th>
+                        <th>Permissão</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="users-tbody">
+                    <!-- preenchido via JS -->
+                </tbody>
+            </table>
+            <div id="empty-state" class="empty-state" style="display:none;">
+                Nenhum usuário encontrado.
+            </div>
+        </div>
+    </div>
+
+    <script src="/admin/users.js"></script>
+
+</body>
+</html>

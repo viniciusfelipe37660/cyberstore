@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+#header-placeholder {
+    width: 100%;
+}
+
+#header-placeholder > * {
+    display: flex;
+}
+
+/* Como os elementos do header.html são injetados soltos,
+   vamos envolvê-los visualmente com flexbox no container pai */
+#header-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1rem 5%;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap;
+}
+
+.logo-header {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+.search-header {
+    flex: 1;
+    max-width: 400px;
+    padding: 0.6rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.search-header:focus {
+    border-color: #00b894;
+}
+
+.nav-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-header a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    white-space: nowrap;
+}
+
+.nav-header a:hover {
+    color: #00b894;
+}
+
+.nav-header a:first-child {
+    background: #00b894;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+}
+
+.nav-header a:first-child:hover {
+    background: #019875;
+    color: #fff;
+}
+
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.cart-count {
+    background: #00b894;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 0.15rem 0.5rem;
+    border-radius: 50%;
+}
+
+/* Responsivo: empilha em telas pequenas */
+@media (max-width: 768px) {
+    #header-placeholder {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .search-header {
+        max-width: 100%;
+    }
+
+    .nav-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+.user-greeting {
+    font-size: 0.9rem;
+    color: #333;
+    white-space: nowrap;
+}
+
+.user-greeting #user-name {
+    font-weight: bold;
+    color: #00b894;
+}
+
+#logout-btn {
+    color: #e74c3c !important;
+}
+.cart-link {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    color: #333;
+    transition: color 0.2s;
+}
+
+.cart-link:hover {
+    color: #00b894;
+}
+
+.cart-link svg {
+    width: 24px;
+    height: 24px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #00b894;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 0.1rem 0.4rem;
+    border-radius: 50%;
+    min-width: 16px;
+    text-align: center;
+    line-height: 1.3;
+}
